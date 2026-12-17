@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NTG1 · Infinitum</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 18px;color:#111}h1{font-size:26px}h2{font-size:19px;margin-top:28px}code{background:#f2f2f2;padding:1px 4px;border-radius:4px}footer{margin-top:40px;color:#555;font-size:14px}</style>
+</head><body>
+<h1>NTG1</h1>
+<p>NTG1 es un programa de operaciones (clientes, agenda, facturación, compras e inventario) desarrollado por <b>Infinitum Group</b> (Luis Aguilar) para un cliente de servicios. Funciona sobre Google Apps Script, dentro de la cuenta de Google del propio cliente.</p>
+
+<h2>Instalador NTG1 (aplicación de Google "Infinitum NTG1 Instalador")</h2>
+<p>El instalador es una aplicación web privada que solo pueden usar las cuentas autorizadas por Infinitum. Con el permiso de la persona que instala, crea en <b>su propia cuenta de Google</b> un proyecto "NTG1", copia el programa, lo publica y prepara una base vacía. No copia datos de otros clientes.</p>
+<p>Permisos que solicita el instalador y para qué se usan:</p>
+<ul>
+<li><code>script.projects</code> y <code>script.deployments</code>: crear el proyecto NTG1 en la cuenta de quien instala, subir su código y publicarlo.</li>
+<li><code>script.external_request</code>: llamar a la API de Google Apps Script para hacer lo anterior.</li>
+<li><code>userinfo.email</code>: saber qué cuenta de Google está instalando, para comprobar que está autorizada.</li>
+</ul>
+
+<h2>Acceso con Google a NTG1</h2>
+<p>Las personas aprobadas por el propietario de NTG1 pueden entrar con "Identificarse con Google". Esa identificación solo pide <code>openid</code> y <code>email</code>, y se usa únicamente para comprobar que la cuenta corresponde a un usuario activo de NTG1.</p>
+
+<p><a href="privacidad.html">Política de privacidad</a></p>
+<footer>Contacto: <a href="mailto:luis.alonso.aguilar@outlook.com">luis.alonso.aguilar@outlook.com</a> · Infinitum Group (Luis Aguilar), Costa Rica.</footer>
+</body></html>
